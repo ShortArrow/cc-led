@@ -11,8 +11,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest --coverage",
-    "test:fast": "vitest run --reporter=basic --maxConcurrency=1",
-    "test:stable": "vitest run test/phase1/ test/phase2/ test/phase3/ test/phase4/ test/phase5/ test/phase6/ test/phase7/ test/phase8/ test/phase9/ test/phase10/ test/phase11/ --reporter=basic && npx vitest run --config vitest.config.phase12.js --reporter=basic",
+    "test:fast": "vitest run --reporter=default --maxConcurrency=1",
+    "test:stable": "vitest run test/phase1/ test/phase2/ test/phase3/ test/phase4/ test/phase5/ test/phase6/ test/phase7/ test/phase8/ test/phase9/ test/phase10/ test/phase11/ --reporter=default && npx vitest run --config vitest.config.phase12.js --reporter=default",
     "test:ci": "npm run test:stable",
     "test:phase9": "vitest run test/phase9/cli-service.test.js",
     "test:phase12": "npx vitest run --config vitest.config.phase12.js"
@@ -58,8 +58,8 @@
     "chalk": "^5.3.0"
   },
   "devDependencies": {
-    "vitest": "^1.0.0",
-    "@vitest/coverage-v8": "^1.0.0"
+    "vitest": "^4.1.12",
+    "@vitest/coverage-v8": "^4.1.12"
   },
   "engines": {
     "node": ">=16.0.0"

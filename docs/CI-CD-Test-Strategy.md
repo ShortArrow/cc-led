@@ -12,7 +12,7 @@ npm run test:coverage # Generate coverage report
 ```bash
 npm test             # Run all tests
 npm run test:watch   # Watch mode
-npm run test:fast    # Quick run with basic reporter
+npm run test:fast    # Quick run with the default reporter
 ```
 
 ### Individual Phases
@@ -109,7 +109,7 @@ LOG_LEVEL=info      # Logging level
     "test:watch": "vitest",
     "test:coverage": "vitest --coverage",
     "test:ci": "npm run test:stable",
-    "test:stable": "vitest run test/phase1/ test/phase2/ test/phase3/ test/phase4/ test/phase5/ test/phase6/ test/phase7/ test/phase8/ test/phase9/ test/phase10/ test/phase11/ test/phase12/ --reporter=basic",
+    "test:stable": "vitest run test/phase1/ test/phase2/ test/phase3/ test/phase4/ test/phase5/ test/phase6/ test/phase7/ test/phase8/ test/phase9/ test/phase10/ test/phase11/ test/phase12/ --reporter=default",
     "test:phase9": "vitest run test/phase9/cli-service.test.js"
   }
 }
