@@ -29,7 +29,7 @@ export function createBasicSerialMock() {
   };
 
   vi.mock('serialport', () => ({
-    SerialPort: vi.fn((config, callback) => {
+    SerialPort: vi.fn(function (config, callback) {
       if (callback) setImmediate(() => callback(null));
       return mockSerialPortInstance;
     })
@@ -60,7 +60,7 @@ export function createSerialMockWithResponse(response) {
   };
 
   vi.mock('serialport', () => ({
-    SerialPort: vi.fn((config, callback) => {
+    SerialPort: vi.fn(function (config, callback) {
       if (callback) setImmediate(() => callback(null));
       return mockSerialPortInstance;
     })
@@ -87,7 +87,7 @@ export function createSerialMockWithNoResponse() {
   };
 
   vi.mock('serialport', () => ({
-    SerialPort: vi.fn((config, callback) => {
+    SerialPort: vi.fn(function (config, callback) {
       if (callback) setImmediate(() => callback(null));
       return mockSerialPortInstance;
     })
