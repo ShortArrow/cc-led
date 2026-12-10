@@ -25,6 +25,6 @@ export default defineConfig({
       concurrent: true
     },
     // Add reporters for better feedback
-    reporters: process.env.CI ? ['basic'] : ['verbose']
+    reporters: process.env.CI ? [['default', { summary: false }]] : ['verbose']
   }
 });

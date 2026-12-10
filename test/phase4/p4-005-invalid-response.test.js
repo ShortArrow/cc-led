@@ -31,7 +31,7 @@ const mockSerialPortInstance = {
 };
 
 vi.mock('serialport', () => ({
-  SerialPort: vi.fn((config, callback) => {
+  SerialPort: vi.fn(function (config, callback) {
     if (callback) setImmediate(() => callback(null));
     return mockSerialPortInstance;
   })

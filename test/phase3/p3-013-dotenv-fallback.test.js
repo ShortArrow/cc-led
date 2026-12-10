@@ -16,7 +16,7 @@ const mockWrite = vi.fn((data, callback) => {
 const portInstances = new Map();
 
 vi.mock('serialport', () => ({
-  SerialPort: vi.fn((config, callback) => {
+  SerialPort: vi.fn(function (config, callback) {
     const instance = {
       write: mockWrite,
       close: vi.fn((callback) => { if (callback) callback(); }),
